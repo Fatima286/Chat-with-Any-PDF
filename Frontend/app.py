@@ -24,7 +24,7 @@ if uploaded_file is not None:
         if response.status_code == 200:
             data = response.json()
             st.session_state.session_id = data["session_id"]
-            st.write(st.session_state.session_id)
+            
             st.session_state.chat_history = []  # clear old chat when a new doc is uploaded
             st.success("PDF processed! You can start asking questions.")
         else:
